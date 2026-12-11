@@ -19,7 +19,6 @@ This website presents my background, projects, activities, technical skills, and
 
 This website is built based on the **[al-folio](https://github.com/alshedivat/al-folio)** Jekyll theme created by Maruan Al-Shedivat and contributors. Powered by [Jekyll](https://jekyllrb.com/) and hosted on [GitHub Pages](https://pages.github.com/).
 
-
 ## Local Development
 
 ### Prerequisites
@@ -47,13 +46,13 @@ This website is built based on the **[al-folio](https://github.com/alshedivat/al
 
 ### Editing the Website
 
-| File or Directory | Purpose |
-| --- | --- |
-| `_config.yml` | Website configuration |
-| `_pages/` | Website pages |
-| `_data/` | Structured website data |
-| `assets/` | Images and other static resources |
-| `README.md` | Project documentation |
+| File or Directory | Purpose                           |
+| ----------------- | --------------------------------- |
+| `_config.yml`     | Website configuration             |
+| `_pages/`         | Website pages                     |
+| `_data/`          | Structured website data           |
+| `assets/`         | Images and other static resources |
+| `README.md`       | Project documentation             |
 
 ### Previewing Changes
 
